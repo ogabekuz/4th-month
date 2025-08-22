@@ -1,0 +1,110 @@
+{
+	"info": {
+		"_postman_id": "f39f55db-6e76-4b30-b552-febb35643889",
+		"name": "4-7-dars",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46141161",
+		"_collection_link": "https://ogabekboymirzayev.postman.co/workspace/Ogabek-Boymirzayev's-Workspace~cddd5213-2794-48af-887b-c9cc32488b06/collection/46141161-f39f55db-6e76-4b30-b552-febb35643889?action=share&source=collection_link&creator=46141161"
+	},
+	"item": [
+		{
+			"name": "GET",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Uzbekistan\",\n    \"population\": 37000000\n}"
+				},
+				"url": {
+					"raw": "localhost:3000/country/ccb5ff32-f262-4df6-acbd-886e6600651d",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"country",
+						"ccb5ff32-f262-4df6-acbd-886e6600651d"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Uzbekistan\",\n    \"population\": 37000000\n}"
+				},
+				"url": {
+					"raw": "localhost:3000/country/ccb5ff32-f262-4df6-acbd-886e6600651d",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"country",
+						"ccb5ff32-f262-4df6-acbd-886e6600651d"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Uzbekistan\",\n    \"population\": 37000000\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:3000/country",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"country"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "patch",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Uzbekistan\",\n    \"population\": 37000000\n}"
+				},
+				"url": {
+					"raw": "localhost:3000/country/43d9418f-d5da-40b8-b6c2-4380a1c894e7",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"country",
+						"43d9418f-d5da-40b8-b6c2-4380a1c894e7"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
